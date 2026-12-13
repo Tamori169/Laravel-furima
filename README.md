@@ -170,7 +170,7 @@ MAIL_FROM_NAME="${APP_NAME}"
 ```bash
 docker-compose exec php bash
 stripe login
-stripe listen --forward-to http://nginx/stripe/webhook
+stripe listen --all-snapshot --forward-to http://nginx/stripe/webhook
 ```
 
 5. `.env` に設定
@@ -188,7 +188,7 @@ STRIPE_WEBHOOK_SECRET=whsec_xxxxxxxxxxxxx
 ```
 docker-compose exec php bash
 stripe login
-stripe listen --forward-to http://nginx/stripe/webhook
+stripe listen --all-snapshot --forward-to http://nginx/stripe/webhook
 ```
 
 ## 機能テスト実行手順
